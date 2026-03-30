@@ -1,0 +1,22 @@
+# Database (ephemeral on Streamlit Cloud, will be recreated)
+survey_data.db
+survey_data.db-wal
+survey_data.db-shm
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets (NEVER commit this)
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
